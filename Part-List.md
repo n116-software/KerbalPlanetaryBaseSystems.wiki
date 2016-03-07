@@ -11,4 +11,7 @@ KAS
 
 # Default Parts
 
-### Habitats 
+### Habitats
+
+**Central Hub**
+![](http://i.imgur.com/ertTGh3.png)
