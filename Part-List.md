@@ -26,6 +26,13 @@
 
 ### Utility
 
+| Image | Part | Description | Special|
+|-------|------|-------------|------|
+|![](http://i.imgur.com/tK00tNo.png)|Planetary Service Bay|A service bay that can store other smaller parts| ~ |
+|![](http://i.imgur.com/BORR6bF.png)|"Bigfoot" Low Profile Landing-Leg|A landing leg that can be attached on the sides of the bases| ~ |
+|![](http://i.imgur.com/TDYPlzO.png)|"Little Bigfoot" Underside Landing-Leg|A landing leg that can be attached underneath the bases| ~ |
+|![](http://i.imgur.com/UL0AtsQ.png)|Attachable Landing Gear |Landing gear that can be attached to the landing legs or bases| Can be decoupled from the vessel |
+
 ### Storage
 
 | Image | Part | Description | Capacity|
@@ -48,10 +55,26 @@
 
 ### Structural
 
+| Image | Part | Description |
+|-------|------|-------------|
+|![](http://i.imgur.com/HHXfSKX.png)|Small Size Adapter|An adapter for the size 1 profile|
+|![](http://i.imgur.com/UzaTPLq.png)|MK2 Adapter|An adapter for the MK2 profile|
+|![](http://i.imgur.com/NVUYq5K.png)|Base Bi-Coupler|Allows to stack two base profile parts on a size 2 rocket|
+|![](http://i.imgur.com/cfjIMsv.png)|Base Tri-Coupler|Allows to stack three base profile parts on a size 3 rocket|
+|![](http://i.imgur.com/NuW1TZp.png)|Base Separator|Can be used to create bases that need to separate|
+
 ### Science
+| Image | Part | Description |Crew|
+|-------|------|-------------|-------|
+|![](http://i.imgur.com/lln5yjI.png)|Science Container|The container version of the Science Jr.|~|
+
 
 ### Miscellaneous
-
+| Image | Part | Description |Special|
+|-------|------|-------------|-------|
+|![](http://i.imgur.com/NwXiZEN.png)|Base Heat Shield|The heatshield can be used for reentry into an atmosphere|~|
+|![](http://i.imgur.com/wZACCZJ.png)|Inline Drill|This inline drill can be used to gather ore|Harvests Ore|
+|![](http://i.imgur.com/2j8qNmS.png)|Planetary ISRU|An ISRU for the base profile|Converts Ore into various fuels|
 
 ***
 
