@@ -35,6 +35,7 @@
 |![](http://i.imgur.com/B3r8J9J.png)|Modular 6X Storage|A big modular container rack for the bases| 6 Containers | 
 |![](http://i.imgur.com/Be0MpbB.png)|Modular Inline 4X Storage|A small modular container rack for the mid-sized rocket profile| 4 Containers | 
 |![](http://i.imgur.com/V3GWmtW.png)|Modular Inline 8X Storage|A big modular container rack for the mid-sized rocket profile| 8 Containers |
+|![](http://i.imgur.com/sYIENbZ.png)|Modular Storage End |An end part for the base profile | 1 Container |
 |![](http://i.imgur.com/2cwrw1b.png)|Z-3K Battery Container|A battery for the modular container systzem| 3500 EC| 
 |![](http://i.imgur.com/5uQ4iIE.png)|FuelCell Container|A container that generates EC from Liguid Fuel and Oxidizer| ~| 
 |![](http://i.imgur.com/5ba80QU.png)|Liquid Fuel Container|A container for Liguid Fuel| 200 Liquid Fuel | 
