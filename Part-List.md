@@ -1,5 +1,5 @@
 # Content
-Default Parts  
+[[Default Parts|Default Parts]]  
 Life Support  
 KIS  
 KAS  
