@@ -27,6 +27,7 @@
 ### Utility
 
 ### Storage
+
 | Image | Part | Description | Capacity|
 |-------|------|-------------|------|---------|
 |![](http://i.imgur.com/63igkkl.png)|Modular 2X Storage|A small modular container rack for the bases| 2 Containers | 
@@ -43,6 +44,9 @@
 |![](http://i.imgur.com/NRDzJwr.png)|Xenon Container|A container for Xenon| 5350 Xenon |
 |![](http://i.imgur.com/0IUFFGb.png)|Small Ore Container|A small container for Ore| 200 Ore | 
 |![](http://i.imgur.com/hCp2nmu.png)|Big Ore Container|A big container for Ore| 400 Ore | 
+
+### Structural
+
 ### Science
 
 ### Miscellaneous
