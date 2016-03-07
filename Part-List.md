@@ -1,7 +1,7 @@
 # Content
-[Default Parts](#Default Parts)  
-[Life Support](#Life Support)  
-[Other Mods](#Other Mods)  
+[Default Parts](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#default-parts)  
+[Life Support](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#life-support)  
+[Other Mods](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#other-mods)  
 
 ***
 
