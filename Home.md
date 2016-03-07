@@ -2,7 +2,7 @@
 
 ![](http://i.imgur.com/ZIjz3LM.png)
 
-The current version of this mod is 1.0.2. which was published at the 6th march 2016.
+The current version of this mod is 1.0.2. which was published at the 6th March 2016.
 
 ---
 
