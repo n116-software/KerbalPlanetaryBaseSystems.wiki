@@ -17,6 +17,13 @@
 
 ### Control
 
+| Image | Part | Description | Crew | Needs for Control |
+|-------|------|-------------|------|---------|
+|![](http://i.imgur.com/H47xHvV.png)|Planetary Command Module|A modules that allows the Kerbals to control the vessel.| 2 | 1 Kerbal | 
+|![](http://i.imgur.com/NdaoJdh.png)|Planetary Cupola|A command module that offers a nice view from its big windows| 1 | 1 Kerbal | 
+|![](http://i.imgur.com/ojFTpbk.png)|Automated Control "HAL"|An advanced automatic control module. It includes a strong reaction wheel for more control.| 0 | 3.0 EC/min | 
+|![](http://i.imgur.com/fMNMQDg.png)|Landing Control "MAL"|An automatic control module that is escpecially handy for landing| 0 | 1.2 EC/min | 
+
 ### Utility
 
 ### Storage
