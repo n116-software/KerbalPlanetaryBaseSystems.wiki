@@ -14,7 +14,7 @@ For discussion and suggestions regarding this mod, please feel free to look at t
 
 ### Contents (Still TODO)
 
-* Part List
+* [Part List](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List)
 * User-Guide
 * Supported Mods
 * Life Support Guide
