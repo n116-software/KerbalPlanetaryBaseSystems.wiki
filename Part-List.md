@@ -68,6 +68,14 @@
 |-------|------|-------------|-------|
 |![](http://i.imgur.com/lln5yjI.png)|Science Container|The container version of the Science Jr.|~|
 
+### Garages
+| Image | Part | Description |
+|-------|------|-------------|
+|![](http://i.imgur.com/v7xHz5A.png)|Garage Adapter|An adapter for the garage parts to be connected to the base profile|
+|![](http://i.imgur.com/2ZYjPMd.png)|Garage Front|The front piece of the garage parts. With an adjustable ramp for loading and unloading|
+|![](http://i.imgur.com/EV1pl8H.png)|Garage with Side-Door|The main piece of the garages. Had space for a rover. It also has ramps on the side for loading and unloading|
+|![](http://i.imgur.com/XvOz4lp.png)|Garage Structure|This structural piece for the garages can be used to attach landing lags and wheels to the garages|
+|![](http://i.imgur.com/1HMvaGU.png)|Garage Cover|The cover an be attached to the underside of the garages to build a full MK3 profile for a more aerodynamic rocket. It can be detached later when not needed anymore. The model can be switched to fit under all the other garage pieces.|
 
 ### Miscellaneous
 | Image | Part | Description |Special|
