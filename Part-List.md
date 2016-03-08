@@ -61,7 +61,7 @@
 |![](http://i.imgur.com/UzaTPLq.png)|MK2 Adapter|An adapter for the MK2 profile|
 |![](http://i.imgur.com/NVUYq5K.png)|Base Bi-Coupler|Allows to stack two base profile parts on a size 2 rocket|
 |![](http://i.imgur.com/cfjIMsv.png)|Base Tri-Coupler|Allows to stack three base profile parts on a size 3 rocket|
-|![](http://i.imgur.com/NuW1TZp.png)|Base Separator|Can be used to create bases that need to separate|
+|![](http://i.imgur.com/NuW1TZp.png)|Base Separator|The separator can be used to create bases that need to be in separate pieces when landing, but need to be one piece for launch.|
 
 ### Science
 | Image | Part | Description |Crew|
