@@ -65,11 +65,13 @@
 |![](http://i.imgur.com/yfcWdZI.png)|Docking-Port|A docking port for the base profile. Is compatible with the 1.25m docking ports|
 |![](http://i.imgur.com/kEJIxew.png)|Corridor Docking-Port|A docking port for the corridors. Is compatible with the 1.25m docking ports|
 |![](http://i.imgur.com/LHqzNpi.png)|Planetary Adapter|A structural piece that allows the attachment of landing legs and landing gear|
+|![](http://i.imgur.com/E8RzPmY.png)|Cross-Way|A structural piece to connect parts of the base to build a bigger one. It changes its appearance according to the attached parts|
 
 ### Science
 | Image | Part | Description |Crew|
 |-------|------|-------------|-------|
 |![](http://i.imgur.com/lln5yjI.png)|Science Container|The container version of the Science Jr.|~|
+|![](http://i.imgur.com/XJfDZU7.png)|SPlanetary Laboratory|A fully operational laboratory for bases on other planets. Including a telescope! Needs one Kerbal to operate|2 Kerbals|
 
 ## Corridors
 
@@ -98,6 +100,7 @@
 |![](http://i.imgur.com/2j8qNmS.png)|Planetary ISRU|An ISRU for the base profile|Converts Ore into various fuels|
 |![](http://i.imgur.com/qJgDZxO.png)|Airlock Mid-Section|An airlock for the base profile. Can be used inline|Holds one Kerbal, has KIS Storage|
 |![](http://i.imgur.com/8n9WJam.png)|Airlock |An airlock for the base profile. Can be placed at the ends the base|Holds one Kerbal, has KIS Storage|
+|![](http://i.imgur.com/PMRKHwi.png)|Planetary Greenhouse|A greenhouse for bases on other planets.| Can be used with the life support mods to produce suppplies/food|
 
 ***
 
@@ -120,4 +123,3 @@
 ***
 
 #Other Mods
-
