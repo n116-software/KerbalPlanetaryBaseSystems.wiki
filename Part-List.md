@@ -68,6 +68,16 @@
 |-------|------|-------------|-------|
 |![](http://i.imgur.com/lln5yjI.png)|Science Container|The container version of the Science Jr.|~|
 
+## Corridors
+
+| Image | Part | Description |Special|
+|-------|------|-------------|-------|
+|![](http://i.imgur.com/9BKZ4Dk.png)|Corridor Airlock|An airlock for the corridors|Can hold 1 Kerbal|
+|![](http://i.imgur.com/TINElW0.png)|Two-End Corridor with landingleg mount|A corridor that has attachment points for two landing legs or landing gear|~|
+|![](http://i.imgur.com/wy7uUkK.png)|Corridor ending|An end piece for the corridors|~|
+|![](http://i.imgur.com/ivndldP.png)|4-ended modular Corridor|A corridor that can be attached to up to four other parts|changes its appearance dending on attached parts|
+|![](http://i.imgur.com/6pUCDUl.png)|6-ended modular Corridor|A corridor that can be attached to up to six other parts|changes its appearance dending on attached parts|
+
 ### Garages
 | Image | Part | Description |
 |-------|------|-------------|
