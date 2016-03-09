@@ -71,7 +71,7 @@
 | Image | Part | Description |Crew|
 |-------|------|-------------|-------|
 |![](http://i.imgur.com/lln5yjI.png)|Science Container|The container version of the Science Jr.|~|
-|![](http://i.imgur.com/XJfDZU7.png)|SPlanetary Laboratory|A fully operational laboratory for bases on other planets. Including a telescope! Needs one Kerbal to operate|2 Kerbals|
+|![](http://i.imgur.com/XJfDZU7.png)|Planetary Laboratory|A fully operational laboratory for bases on other planets. Including a telescope! Needs one Kerbal to operate|2 Kerbals|
 
 ## Corridors
 
