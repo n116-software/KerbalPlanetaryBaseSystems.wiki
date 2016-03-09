@@ -1,6 +1,6 @@
 # Content
 [Default Parts](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#default-parts)  
-[Life Support](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#life-support (TODO))  
+[Life Support](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#life-support)  
 [Other Mods](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List#other-mods)  
 
 ***
@@ -104,8 +104,8 @@
 
 ***
 
-#Life Support (TODO)
-
+#Life Support 
+(TODO)
 ### TAC-LS
 
 ### USI-LS
@@ -122,4 +122,5 @@
 
 ***
 
-#Other Mods (TODO)
+#Other Mods
+ (TODO)
