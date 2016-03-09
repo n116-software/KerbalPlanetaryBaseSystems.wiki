@@ -32,7 +32,7 @@
 |![](http://i.imgur.com/BORR6bF.png)|"Bigfoot" Low Profile Landing-Leg|A landing leg that can be attached on the sides of the bases| ~ |
 |![](http://i.imgur.com/TDYPlzO.png)|"Little Bigfoot" Underside Landing-Leg|A landing leg that can be attached underneath the bases| ~ |
 |![](http://i.imgur.com/UL0AtsQ.png)|Attachable Landing Gear |Landing gear that can be attached to the landing legs or bases| Can be decoupled from the vessel |
-
+|![](http://i.imgur.com/oMzUCii.png)|LV25 "Meerkat" Landing Assist |A structural piece that allows attachment of landing legs and landing gear| Has two engines to land on other planets |
 ### Storage
 
 | Image | Part | Description | Capacity|
@@ -62,6 +62,9 @@
 |![](http://i.imgur.com/NVUYq5K.png)|Base Bi-Coupler|Allows to stack two base profile parts on a size 2 rocket|
 |![](http://i.imgur.com/cfjIMsv.png)|Base Tri-Coupler|Allows to stack three base profile parts on a size 3 rocket|
 |![](http://i.imgur.com/NuW1TZp.png)|Base Separator|The separator can be used to create bases that need to be in separate pieces when landing, but need to be one piece for launch.|
+|![](http://i.imgur.com/yfcWdZI.png)|Docking-Port|A docking port for the base profile. Is compatible with the 1.25m docking ports|
+|![](http://i.imgur.com/kEJIxew.png)|Corridor Docking-Port|A docking port for the corridors. Is compatible with the 1.25m docking ports|
+|![](http://i.imgur.com/LHqzNpi.png)|Planetary Adapter|A structural piece that allows the attachment of landing legs and landing gear|
 
 ### Science
 | Image | Part | Description |Crew|
@@ -93,6 +96,8 @@
 |![](http://i.imgur.com/NwXiZEN.png)|Base Heat Shield|The heatshield can be used for reentry into an atmosphere|~|
 |![](http://i.imgur.com/wZACCZJ.png)|Inline Drill|This inline drill can be used to gather ore|Harvests Ore|
 |![](http://i.imgur.com/2j8qNmS.png)|Planetary ISRU|An ISRU for the base profile|Converts Ore into various fuels|
+|![](http://i.imgur.com/qJgDZxO.png)|Airlock Mid-Section|An airlock for the base profile. Can be used inline|Holds one Kerbal, has KIS Storage|
+|![](http://i.imgur.com/8n9WJam.png)|Airlock |An airlock for the base profile. Can be placed at the ends the base|Holds one Kerbal, has KIS Storage|
 
 ***
 
