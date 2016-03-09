@@ -33,6 +33,7 @@
 |![](http://i.imgur.com/TDYPlzO.png)|"Little Bigfoot" Underside Landing-Leg|A landing leg that can be attached underneath the bases| ~ |
 |![](http://i.imgur.com/UL0AtsQ.png)|Attachable Landing Gear |Landing gear that can be attached to the landing legs or bases| Can be decoupled from the vessel |
 |![](http://i.imgur.com/oMzUCii.png)|LV25 "Meerkat" Landing Assist |A structural piece that allows attachment of landing legs and landing gear| Has two engines to land on other planets |
+
 ### Storage
 
 | Image | Part | Description | Capacity|
@@ -68,12 +69,13 @@
 |![](http://i.imgur.com/E8RzPmY.png)|Cross-Way|A structural piece to connect parts of the base to build a bigger one. It changes its appearance according to the attached parts|
 
 ### Science
+
 | Image | Part | Description |Crew|
 |-------|------|-------------|-------|
 |![](http://i.imgur.com/lln5yjI.png)|Science Container|The container version of the Science Jr.|~|
 |![](http://i.imgur.com/XJfDZU7.png)|Planetary Laboratory|A fully operational laboratory for bases on other planets. Including a telescope! Needs one Kerbal to operate|2 Kerbals|
 
-## Corridors
+### Corridors
 
 | Image | Part | Description |Special|
 |-------|------|-------------|-------|
@@ -84,6 +86,7 @@
 |![](http://i.imgur.com/6pUCDUl.png)|6-ended modular Corridor|A corridor that can be attached to up to six other parts|changes its appearance dending on attached parts|
 
 ### Garages
+
 | Image | Part | Description |
 |-------|------|-------------|
 |![](http://i.imgur.com/v7xHz5A.png)|Garage Adapter|An adapter for the garage parts to be connected to the base profile|
@@ -93,6 +96,7 @@
 |![](http://i.imgur.com/1HMvaGU.png)|Garage Cover|Can be attached to the underside of the garages for a full MK3 profile and be detached later. The model is switchable to fit under all garage pieces.|
 
 ### Miscellaneous
+
 | Image | Part | Description |Special|
 |-------|------|-------------|-------|
 |![](http://i.imgur.com/NwXiZEN.png)|Base Heat Shield|The heatshield can be used for reentry into an atmosphere|~|
