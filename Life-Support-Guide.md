@@ -1,7 +1,7 @@
 Kerbal Planetary Base Systems supports seven different life support mods for Kerbal Space Program. This page explains the provided parts for these Life Support Mods and how to use them.
 
 # Content
-[TAC-LS](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Life-Support-Guide#tac-ls) 
+[TAC-LS](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Life-Support-Guide#tac-ls)  
 [USI-LS](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Life-Support-Guide#usi-ls)  
 Deepfreeze continued  
 Snacks!  
