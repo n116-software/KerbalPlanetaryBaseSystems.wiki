@@ -32,7 +32,7 @@ The sabatier reactor uses CO2 and Hydrogen to produce fresh Water and some waste
 
 **Fuel-Cell:**  
 The Fuel-Cell consumes Oxygen and Hydrogen to produce Water and EC.
-![](http://i.imgur.com/NpSklm7.png)
+![](http://i.imgur.com/NpSklm7.png {width=400px height=200px})
 
 
 **Airfilter:**   
