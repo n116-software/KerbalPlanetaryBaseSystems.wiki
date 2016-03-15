@@ -15,37 +15,45 @@ As TAC-LS is the most complex Life-Support Mod available for KSP, the support fo
 ### Parts:
 
 **Water Purifier:**  
-The Water Purifier filters the Waste-Water the Kerbals produce. The outcome is pure water and waste.
-![](http://i.imgur.com/FUdt6Ju.png)
+The Water Purifier filters the Waste-Water the Kerbals produce. The outcome is pure water and waste.  
+<img src="http://i.imgur.com/FUdt6Ju.png" width="450">
+
 
 **Carbon Extractor:**  
-The carbon extractor filters the CO2 from the Kerbals or the CO2 havested from the planet and produces Oxygen and Waste
-![](http://i.imgur.com/huT2KeO.png)
+The carbon extractor filters the CO2 from the Kerbals or the CO2 havested from the planet and produces Oxygen and Waste.  
+<img src="http://i.imgur.com/huT2KeO.png" width="450">  
 
 **Elektron:**  
-The elektron splits the water to get breathable oxygen and hydrogen.
-![](http://i.imgur.com/7RM6U51.png)
+The elektron splits the water to get breathable oxygen and hydrogen.  
+<img src="http://i.imgur.com/7RM6U51.png" width="450">  
+
 
 **Sabatier Reactor:**  
-The sabatier reactor uses CO2 and Hydrogen to produce fresh Water and some waste
-![](http://i.imgur.com/gI5otwX.png)
+The sabatier reactor uses CO2 and Hydrogen to produce fresh Water and some waste.  
+<img src="http://i.imgur.com/gI5otwX.png" width="450">  
+
 
 **Fuel-Cell:**  
-The Fuel-Cell consumes Oxygen and Hydrogen to produce Water and EC.
-![](http://i.imgur.com/NpSklm7.png {width=400px height=200px})
-
+The Fuel-Cell consumes Oxygen and Hydrogen to produce Water and EC.  
+<img src="http://i.imgur.com/NpSklm7.png" width="450">  
 
 **Airfilter:**   
-The airfilter can be used on planets with an atmosphere to harvest Oxygen, CO2 or Hydrogen. What resources can be harvested depends on the planet. This can be seen in the next chapter.
-![](http://i.imgur.com/bKCaGcK.png)
+The airfilter can be used on planets with an atmosphere to harvest Oxygen, CO2 or Hydrogen. What resources can be harvested depends on the planet. This can be seen in the next chapter.  
+<img src="http://i.imgur.com/bKCaGcK.png" width="450">  
+
 
 **Algae Farm:**  
-The Algae Farm uses Ore and some Waste to produce Organics that can be used in the Greenhouse the grow Food
-![](http://i.imgur.com/F5HAvlN.png)
+The Algae Farm uses Ore and some Waste to produce Organics that can be used in the Greenhouse the grow Food.  
+<img src="http://i.imgur.com/F5HAvlN.png" width="450">  
+
 
 **Greenhouse and Container Greenhouse:**  
-The Greenhouse and the smaller Container Greenhouse can be used to grow Food for the Kerbals from Waste, Water and Organics. It consumes CO2 as a byproduct and produces Oxygen.
-![](http://i.imgur.com/JX467ea.png)
+The Greenhouse and the smaller Container Greenhouse can be used to grow Food for the Kerbals from Waste, Water and Organics. It consumes CO2 as a byproduct and produces Oxygen.  
+<img src="http://i.imgur.com/JX467ea.png" width="450">  
+
+
+**Cental Hub:**  
+The Central Hub has a Carbon Extractor and an Airfilter capable to support 4 Kerbals already installed.
 
 ### Planets and self-sustaining Bases
 As mentioned in the instruction for TAC-LS it is possible to create self-sustaining bases on some of the planets. This is possible because some of the planets have harvestable resources that can be converted into all the supplies the kerbals need.
@@ -72,12 +80,38 @@ As mentioned in the instruction for TAC-LS it is possible to create self-sustain
 ### Needed Converters for Self Sustaining Bases
 This guide explains what convertes and harvesters are needed on the planets/moons as a bare minimum to have a self-sustaining base for 8 Kerbals
 
-Eve:
-* Drill for Ore
-* Algae Farm x2
-* Greenhouse
-* Container Greenhouse
-* Airfilter for CO2
-* Airfilter for Hydrogen
-* Sabatier Reactor to get Water
-* Carbon Extractor to get Oxygen
+**Eve:**  
+
+| Food | Water | Oxygen |
+| ---- | ----- | ------ |
+| Greenhouse | Airfilter for CO2 | Carbon Extractor |
+|Container Greenhouse|Airfilter for Hydrogen||
+|Drill for Ore|Sabatier Reactor x2||
+|Algae Farm x2|||
+
+**Kerbin/Laythe:**
+
+| Food | Water | Oxygen |
+| ---- | ----- | ------ |
+| Greenhouse | Water-Drill | Airfilter (Oxygen) |
+|Container Greenhouse|||
+|Drill for Ore|||
+|Algae Farm x2|||
+
+**Minmus/Vall/Eeloo:**
+
+| Food | Water | Oxygen |
+| ---- | ----- | ------ |
+| Greenhouse | Water-Drill | Elektron |
+|Container Greenhouse|||
+|Drill for Ore|||
+|Algae Farm x2|||
+
+**Duna:**
+
+| Food | Water | Oxygen |
+| ---- | ----- | ------ |
+| Greenhouse | Water-Drill | Airfilter(CO2)|
+|Container Greenhouse||Carbon Extractor|
+|Drill for Ore|||
+|Algae Farm x2|||
