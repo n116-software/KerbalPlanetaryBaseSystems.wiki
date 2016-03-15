@@ -115,3 +115,14 @@ This guide explains what convertes and harvesters are needed on the planets/moon
 |Container Greenhouse||Carbon Extractor|
 |Drill for Ore|||
 |Algae Farm x2|||
+
+# USI-LS
+
+### Parts:
+
+
+
+### Planets and self-sustaining Bases
+In theory bases on all planets/moons can be self sustaining when a drill for ore is brought with the base. This allows the production of enough Food to keep you Kerbals fed.
+
+Though a Kerbal still cannot stay indefinitely on a base. At least when Habitation is turned on for USI-LS.
