@@ -51,6 +51,9 @@ The Algae Farm uses Ore and some Waste to produce Organics that can be used in t
 The Greenhouse and the smaller Container Greenhouse can be used to grow Food for the Kerbals from Waste, Water and Organics. It consumes CO2 as a byproduct and produces Oxygen.  
 <img src="http://i.imgur.com/JX467ea.png" width="450">  
 
+**Water Drill**  
+The Water Drill is very similar to the normal drill. But instead of ore, it harvests water. _The drills only work on certain planets/moons. These are: Kerbin, Minmus, Duna, Laythe, Vall and Eeloo._  
+<img src="http://i.imgur.com/SdupfKm.png" width="170">
 
 **Cental Hub:**  
 The Central Hub has a Carbon Extractor and an Airfilter capable to support 4 Kerbals already installed.
@@ -117,10 +120,31 @@ This guide explains what convertes and harvesters are needed on the planets/moon
 |Algae Farm x2|||
 
 # USI-LS
+KPBS supports USI-LS. It adds several parts that resemble the convertes/greenhouses used for USI-LS. Additionalla also the Habitation time for the Kerbals is supported. All parts are configured following the recomendations of RoverDude, the author of USI-LS. Currently the _Wear_ of the parts is not fully supported. The habitation parts have _ReplacementParts_ but there exist no additional containers for this resource. For all other resources (NOMS, Mulch, Fertilizer and Water) containers are available. 
 
 ### Parts:
 
+**Algae Farm:**  
+The Algae Farm uses Ore and some Mulch to produce Fertilizer that can be used in the Greenhouse the grow NOMS.  
+<img src="http://i.imgur.com/73TShrE.png" width="450">  
 
+
+**Greenhouse and Container Greenhouse:**    
+The Greenhouse and the smaller Container Greenhouse can be used to grow NOMS for the Kerbals from Mulch and Fertilizer.  
+<img src="http://i.imgur.com/6ky7713.png" width="450"> 
+
+
+**Water Drill:**  
+The Water Drill is very similar to the normal drill. But instead of ore, it harvests water that can be used in the more advanced recyclers. _The drills only work on certain planets/moons. These are: Kerbin, Minmus, Duna, Laythe, Vall and Eeloo._  
+<img src="http://i.imgur.com/SdupfKm.png" width="170">
+
+### Parts with Recyclers
+
+TODO
+
+### Habitation
+
+TODO
 
 ### Planets and self-sustaining Bases
 In theory bases on all planets/moons can be self sustaining when a drill for ore is brought with the base. This allows the production of enough Food to keep you Kerbals fed.
