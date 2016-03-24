@@ -42,10 +42,20 @@ When one Kerbal is sitting inside of the Greenhouse, it can work at a maximum sp
 
 # Using the Container System
 
+TODO
+
 # Attaching Wheels and Landing-Gear
+
+TODO
 
 # Launch into space
 
+TODO
+
 # Landing on a planet/moon
 
+TODO
+
 # Editor Settings
+
+TODO
