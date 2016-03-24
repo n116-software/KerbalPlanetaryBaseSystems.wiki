@@ -12,7 +12,7 @@ KPBS (Kerbal Planetary Base Systems) is a mod for the game Kerbal Space Program.
 
 For discussion and suggestions regarding this mod, please feel free to look at the [Release Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/133606-1). 
 
-### Contents (Still TODO)
+### Contents (Still WIP)
 
 * [Part List](Part List)
 * [User-Guide](User Guide)
