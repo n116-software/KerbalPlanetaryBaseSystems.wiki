@@ -126,7 +126,7 @@ KPBS supports USI-LS. It adds several parts that resemble the convertes/greenhou
 
 **Algae Farm:**  
 The Algae Farm uses Ore and some Mulch to produce Fertilizer that can be used in the Greenhouse the grow NOMS.  
-<img src="http://i.imgur.com/73TShrE.png" width="450">  
+<img src="http://i.imgur.com/lanAUJD.png" width="450">  
 
 
 **Greenhouse and Container Greenhouse:**    
