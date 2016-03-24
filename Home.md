@@ -15,6 +15,6 @@ For discussion and suggestions regarding this mod, please feel free to look at t
 ### Contents (Still TODO)
 
 * [Part List](Part List)
-* User-Guide
+* [User-Guide](User Guide)
 * Supported Mods
 * [Life Support Guide](Life Support Guide)
