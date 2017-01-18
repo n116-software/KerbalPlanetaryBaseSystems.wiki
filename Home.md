@@ -1,6 +1,6 @@
 ### Welcome to the KerbalPlanetaryBaseSystems wiki!
 
-![](http://i.imgur.com/ZIjz3LM.png)
+![](http://i.imgur.com/bayFEql.png)
 
 The current version of this mod is 1.0.6. which was published at the 23rd March 2016.
 
