@@ -5,6 +5,7 @@
 The current version of this mod is 1.0.6. which was published at the 23rd March 2016.
 
 ---
+# This wiki is out of date! Especially the sections about life support. Please refer to the original thread in the forums for support and up to date informations.
 
 ### What is Kerbal Planetary Base Systems?
 
