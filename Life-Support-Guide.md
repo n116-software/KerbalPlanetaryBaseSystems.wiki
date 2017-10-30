@@ -1,5 +1,7 @@
 Kerbal Planetary Base Systems supports seven different life support mods for Kerbal Space Program. This page explains the provided parts for these Life Support Mods and how to use them.
 
+# This Guide is NOT up to date witht the current state of KPSB and/or the life support mods and may contain outdated or wrong informations. For a spreadsheet for the needed setup for TAC-LS see here: [TAC-LS Spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vSAjJHZ9jjlLu6ZHKv_RHNnWMImPfngq2GuRoEKy1UsMwd4Q2D5o2vgkAx0ieWamEfJgf-qWKS7klge/pubhtml)
+
 # Content
 [TAC-LS](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Life-Support-Guide#tac-ls)  
 [USI-LS](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Life-Support-Guide#usi-ls)  
