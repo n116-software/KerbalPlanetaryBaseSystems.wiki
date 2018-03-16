@@ -5,7 +5,7 @@
 
 ***
 
-#Default Parts
+# Default Parts
 
 ### Habitats
 
@@ -108,7 +108,7 @@
 
 ***
 
-#Life Support 
+# Life Support 
 (TODO)
 ## TAC-LS
 
@@ -134,5 +134,5 @@
 
 ***
 
-#Other Mods
+# Other Mods
  (TODO)
