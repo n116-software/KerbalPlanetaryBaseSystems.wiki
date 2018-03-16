@@ -15,7 +15,7 @@ For discussion and suggestions regarding this mod, please feel free to look at t
 
 ### Contents (Still WIP)
 
-* [Part List](Part List)
-* [User-Guide](User Guide)
-* Supported Mods
-* [Life Support Guide](Life Support Guide)
+* [Part List](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Part-List)
+* [User-Guide](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/User-Guide)
+* [Supported Mods \[TODO\] ](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Supported-Mods)
+* [Life Support Guide](https://github.com/Nils277/KerbalPlanetaryBaseSystems/wiki/Life-Support-Guide)
