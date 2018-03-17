@@ -2,7 +2,7 @@
 
 ![](http://i.imgur.com/bayFEql.png)
 
-The current version of this mod is 1.0.6. which was published at the 23rd March 2016.
+The current version of this mod is [1.5.10](https://github.com/Nils277/KerbalPlanetaryBaseSystems/releases) which was published on 8th March 2018.
 
 ---
 ## This wiki is currently out of date! Especially the sections about life support. Please refer to [the original thread in the forums](http://forum.kerbalspaceprogram.com/index.php?/topic/133606-1) for support and up to date information.
